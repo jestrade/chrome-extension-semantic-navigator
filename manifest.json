@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Semantic Navigator",
+  "version": "1.0.0",
+  "description": "Explore a page's HTML semantics and navigate its structure from a side panel.",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "host_permissions": ["<all_urls>"],
+  "action": { "default_title": "Open Semantic Navigator" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "service-worker.js" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}

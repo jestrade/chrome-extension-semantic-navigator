@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Semantic Navigator</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">⌘</span><div><h1>Semantic Navigator</h1><p>Page structure, at a glance</p></div></div>
+    <button id="refresh" title="Rescan page" aria-label="Rescan page">↻</button>
+  </header>
+  <main>
+    <section class="page-card">
+      <div class="eyebrow">CURRENT PAGE</div>
+      <h2 id="page-title">Waiting for page…</h2>
+      <p id="page-url" class="muted"></p>
+      <div id="stats" class="stats"></div>
+    </section>
+    <nav class="tabs" aria-label="Navigation sections">
+      <button class="tab active" data-tab="outline">Outline</button>
+      <button class="tab" data-tab="semantics">Semantics</button>
+    </nav>
+    <section id="outline-view" class="view">
+      <div class="section-heading"><h3>Table of contents</h3><span id="heading-count" class="count">0</span></div>
+      <div id="outline-list" class="tree"><div class="empty">Scanning document…</div></div>
+    </section>
+    <section id="semantics-view" class="view hidden">
+      <div class="section-heading"><h3>Semantic attributes</h3></div>
+      <div id="semantic-summary"></div>
+      <div class="section-heading sub"><h3>Landmarks & elements</h3><span id="element-count" class="count">0</span></div>
+      <div id="semantic-list" class="tree"></div>
+    </section>
+    <div id="notice" class="notice hidden"></div>
+  </main>
+  <footer>Scans headings, landmarks, ARIA roles, and microdata.</footer>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
