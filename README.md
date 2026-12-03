@@ -2,6 +2,16 @@
 
 A Chrome extension (Manifest V3) that shows a page's HTML semantics in the side panel and lets you jump to any part of the page.
 
+## Screenshots
+
+The side panel showing the heading outline of a portfolio site:
+
+![Semantic Navigator outlining a portfolio page](docs/screenshots/portfolio-outline.png)
+
+The side panel on a GitHub repository page, with headings, landmarks, ARIA, and microdata counts:
+
+![Semantic Navigator outlining a GitHub repository page](docs/screenshots/github-outline.png)
+
 ## Features
 
 - **Outline**: a table of contents built from the page's headings (`h1`–`h6` and `role="heading"` with `aria-level`).
